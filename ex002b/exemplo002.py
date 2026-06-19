@@ -1,0 +1,6 @@
+numero= int(input("digite um número: "))
+decimal= float (input('digite um número decimal: '))   
+nome= input("digite seu nome: ") 
+print('número: %d' % numero)
+print('decimal: %f' % decimal)
+print('nome: %s' % nome)
